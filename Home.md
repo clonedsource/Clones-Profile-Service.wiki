@@ -18,7 +18,10 @@
 
 
 ## Methods
-### ``` ProfileService:Initialize(Settings: {}) [MUST USE] ```
-### ``` ProfileService:New(Player: Player) -> Profile: *Profile* ```
-### ``` ProfileService.LoadData(Player: Player) -> Data: {} ```
+### Initialize
+``` ProfileService:Initialize(Settings: {}) [MUST USE] ```
+### New
+``` ProfileService:New(Player: Player) -> Profile: *Profile* ```
+### LoadData
+``` ProfileService.LoadData(Player: Player) -> Data: {} ```
 

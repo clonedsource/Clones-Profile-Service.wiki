@@ -58,7 +58,7 @@
 ### Initialize
 ``` ProfileService:Initialize(Settings: Settings) [MUST USE] ``` <-- Please read the documentation for settings, 
 
-Example: ``` ProfileService:Initialize({StoreName = "ExampleStore", Version = 0, Template = {TestNest = {}, TestCurrency = 100}) ```
+Example: ``` ProfileService:Initialize({StoreName = "ExampleStore", Version = 0, Template = {TestNest = {}, TestCurrency = 100}}) ```
 ### New
 ``` ProfileService:New(Player: Player) -> Profile: *Profile* ```
 
